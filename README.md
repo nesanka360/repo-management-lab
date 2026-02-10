@@ -1,4 +1,4 @@
 # Repository Management Lab
 
-something added
+resolved the conflict
 
